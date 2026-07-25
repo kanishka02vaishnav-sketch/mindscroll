@@ -1,0 +1,158 @@
+/* =======================================
+   THE REACH
+======================================= */
+
+.the-reach{
+    padding:120px 0 180px;
+}
+
+/* =======================================
+   CONTAINER
+======================================= */
+
+.reach-container{
+
+    width:100%;
+    max-width:1380px;
+
+    margin:auto;
+    padding:0 48px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    gap:96px;
+
+    align-items:start;
+
+}
+.reach-content{
+
+    padding-top:32px;
+
+}
+
+/* =======================================
+   IMAGE
+======================================= */
+
+.reach-image{
+
+    width:100%;
+    height:720px;
+
+    overflow:hidden;
+    border-radius:40px;
+
+    background:#E9F0EC;
+
+    box-shadow:
+    0 30px 70px rgba(15,23,42,.06);
+
+}
+
+.reach-image img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+}
+
+/* =======================================
+   CONTENT
+======================================= */
+
+.reach-content{
+
+    max-width:560px;
+
+}
+
+.section-label{
+
+    display:inline-block;
+
+    margin-bottom:28px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    letter-spacing:6px;
+
+    text-transform:uppercase;
+
+    color:#6FAF8F;
+
+}
+
+.reach-content h2{
+
+    font-size:68px;
+
+    line-height:1.05;
+
+    font-weight:500;
+
+    letter-spacing:-2px;
+
+    color:#1B241F;
+
+    max-width:560px;
+
+    margin:0 0 36px;
+
+}
+
+.reach-content p{
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    font-weight:400;
+
+    color:#6B7280;
+
+    max-width:560px;
+
+}
+
+/* =======================================
+   RESEARCH
+======================================= */
+
+.research-marker{
+
+    margin-top:56px;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:13px;
+
+    font-weight:500;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+    color:#6FAF8F;
+
+    cursor:pointer;
+
+    transition:.25s ease;
+
+}
+
+.research-marker:hover{
+
+    opacity:.75;
+
+}

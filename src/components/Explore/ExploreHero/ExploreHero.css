@@ -1,0 +1,178 @@
+/* =======================================
+   EXPLORE HERO
+======================================= */
+
+.explore-hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:160px 0 160px;
+}
+
+/* =======================================
+   CONTAINER
+======================================= */
+
+.explore-hero-container{
+
+    width:100%;
+    max-width:1380px;
+    margin:auto;
+    padding:0 48px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:96px;
+
+    align-items:center;
+}
+
+/* =======================================
+   LEFT
+======================================= */
+
+.hero-left{
+    max-width:600px;
+}
+
+.hero-label{
+
+    display:inline-block;
+
+    margin-bottom:24px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    letter-spacing:6px;
+
+    text-transform:uppercase;
+
+    color:#6FAF8F;
+
+}
+
+.hero-left h1{
+
+    font-size:76px;
+    line-height:1.04;
+    font-weight:500;
+    letter-spacing:-2px;
+
+    color:#1B241F;
+
+    max-width:640px;
+    margin-bottom:44px;
+
+}
+
+.hero-left p{
+
+    max-width:560px;
+
+    font-size:20px;
+    line-height:1.75;
+    font-weight:400;
+
+    color:#6B7280;
+
+    margin-bottom:20px;
+
+}
+
+/* =======================================
+   RIGHT
+======================================= */
+
+.hero-right{
+
+    display:flex;
+    justify-content:center;
+
+}
+
+.hero-image{
+
+    width:100%;
+    height:720px;
+
+    overflow:hidden;
+
+    border-radius:40px;
+
+    background:#E9F0EC;
+
+    box-shadow:
+        0 30px 70px rgba(0,0,0,.07)
+
+}
+
+.hero-image img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+    display:block;
+
+}
+
+/* =======================================
+   HERO SCROLL
+======================================= */
+
+.hero-scroll{
+
+    margin-top:72px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:14px;
+
+}
+
+.hero-scroll span{
+
+    font-size:20px;
+
+    font-weight:500;
+
+    color:#5D6F66;
+
+    letter-spacing:.8px;
+
+}
+.scroll-arrow{
+
+    font-size:30px;
+
+    font-weight:300;
+
+    color:#355E3B;
+
+    animation:floatArrow 2.8s ease-in-out infinite;
+
+}
+
+@keyframes floatArrow{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(8px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}

@@ -72,6 +72,27 @@
 .nav-links a:hover {
   color: #355e3b;
 }
+.nav-link-btn{
+  background:none;
+  border:none;
+  padding:0;
+  margin:0;
+
+  font:inherit;
+
+  color:#5D6F66;
+
+  font-size:16px;
+  font-weight:500;
+
+  cursor:pointer;
+
+  transition:color .25s ease;
+}
+
+.nav-link-btn:hover{
+  color:#355E3B;
+}
 
 /* ===========================
    BUTTONS

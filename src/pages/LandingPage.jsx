@@ -1,4 +1,4 @@
-import Navbar from "../components/Navbar/Navbar";
+
 import Hero from "../components/Hero/Hero";
 import EmotionalTransition from "../components/EmotionalTransition/EmotionalTransition";
 import ReflectionJourney from "../components/ReflectionJourney/ReflectionJourney";
@@ -7,19 +7,21 @@ import HowMindScrollWorks from "../components/HowMindScrollWorks/HowMindScrollWo
 import "./LandingPage.css";
 
 
-export default function LandingPage({ onGetStarted }) {
+export default function LandingPage({
+  onGetStarted,
+  onExplore,
+}) {
   return (
     <>
-    <BackgroundCanvas />
-      <Navbar onGetStarted={onGetStarted} />
 
       <main className="landing-page">
         <Hero onGetStarted={onGetStarted} />
 
         <EmotionalTransition />
 
-        <ReflectionJourney />
-        <HowMindScrollWorks />
+       <ReflectionJourney />
+
+<HowMindScrollWorks />
       </main>
     </>
   );

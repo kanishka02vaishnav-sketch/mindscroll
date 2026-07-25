@@ -1,7 +1,10 @@
 import { useEffect, useState } from "react";
 import "./Navbar.css";
 
-export default function Navbar({ onGetStarted }) {
+export default function Navbar({
+  onExplore,
+  onGetStarted,
+}) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -27,8 +30,18 @@ export default function Navbar({ onGetStarted }) {
   <span>MindScroll</span>
 </a>
 <nav className="nav-links">
-  <a href="#product">Product</a>
-  <a href="#research">Research</a>
+
+  <button
+    className="nav-link-btn"
+    onClick={onExplore}
+  >
+    Explore
+  </button>
+
+  <a href="#research">
+    Research
+  </a>
+
 </nav>
 
         <div className="nav-actions">
@@ -40,7 +53,7 @@ export default function Navbar({ onGetStarted }) {
   className="get-started-btn"
   onClick={onGetStarted}
 >
-  Open MindScroll
+  Start Reflecting
 </button>
         </div>
       </div>
