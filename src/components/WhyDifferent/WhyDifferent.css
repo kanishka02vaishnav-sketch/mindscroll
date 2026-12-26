@@ -1,0 +1,163 @@
+/* =========================================================
+   MINDSCROLL — WHY WE’RE DIFFERENT
+   Locked editorial version
+========================================================= */
+.why-different {
+  position: relative;
+  overflow: hidden;
+  background: #16324A;
+  padding: 128px 0;
+}
+.why-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 32px;
+  text-align: center;
+}
+
+/* =========================================================
+   EYEBROW
+========================================================= */
+
+.why-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 16px;
+  margin-bottom: 28px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.045);
+
+  color: #E68A3A;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.why-eyebrow .dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #E68A3A;
+}
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.why-heading {
+  max-width: none;   /* no longer needed to control wrap — breaks are explicit */
+  margin: 0 auto;
+
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.62;
+  letter-spacing: -0.008em;
+
+  color: #F5F0E8;
+
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+/* =========================================================
+   STEPS
+========================================================= */
+
+.why-steps {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 40px;
+  margin-top: 56px;
+  flex-wrap: wrap;
+}
+
+.why-step {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.why-step-number {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.8rem;
+  font-weight: 500;              
+  color: #E68A3A;
+  line-height: 1;
+  letter-spacing: -0.02em;
+
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+
+  font-optical-sizing: auto;
+  font-variation-settings: "opsz" 40, "WONK" 1, "SOFT" 0;   
+}
+.why-step-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.96rem;     
+  font-weight: 600;
+  color: #FBF4E9;
+  line-height: 1;
+  letter-spacing: 0.01em;
+}
+/* =========================================================
+   BACKGROUND RINGS
+========================================================= */
+
+.why-rings {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.why-ring {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.why-ring-1 {
+  width: 900px;
+  height: 900px;
+  top: -420px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.why-ring-2 {
+  width: 760px;
+  height: 760px;
+  top: -350px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px dashed rgba(230,138,58,0.12);
+}
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+  .why-different {
+    padding: 96px 0;
+  }
+
+  .why-heading {
+    font-size: 46px;
+  }
+
+  .why-steps {
+    gap: 28px;
+    margin-top: 56px;
+  }
+
+  .why-step .label {
+    font-size: 16px;
+  }
+}

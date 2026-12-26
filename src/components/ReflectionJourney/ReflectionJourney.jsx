@@ -3,29 +3,31 @@ import { motion } from "framer-motion";
 import "./ReflectionJourney.css";
 import StepCard from "./StepCard";
 import steps from "./steps";
+import AtmosphereGlow from "../AtmosphereGlow/AtmosphereGlow";
 
 export default function ReflectionJourney() {
- const [currentStep, setCurrentStep] = useState(0);
-const [userInteracted, setUserInteracted] = useState(false);
+  const [currentStep, setCurrentStep] = useState(0);
+  const [userInteracted, setUserInteracted] = useState(false);
 
-const nextStep = () => {
-  setCurrentStep((prev) => (prev + 1) % steps.length);
-};
+  const nextStep = () => {
+    setCurrentStep((prev) => (prev + 1) % steps.length);
+  };
 
-useEffect(() => {
-  if (userInteracted) return;
+  useEffect(() => {
+    if (userInteracted) return;
 
-  const duration =
-    currentStep === 0
-      ? 6500   // Step 1 (more content to read)
-      : 5000;  // Steps 2–4
+    const duration =
+      currentStep === 0
+        ? 6500
+        : 5000;
 
-  const timer = setTimeout(() => {
-    nextStep();
-  }, duration);
+    const timer = setTimeout(() => {
+      nextStep();
+    }, duration);
 
-  return () => clearTimeout(timer);
-}, [currentStep, userInteracted]);
+    return () => clearTimeout(timer);
+  }, [currentStep, userInteracted]);
+
   return (
     <motion.section
       className="journey"
@@ -37,34 +39,59 @@ useEffect(() => {
         ease: [0.22, 1, 0.36, 1],
       }}
     >
+      <AtmosphereGlow variant="reflection" />
+
       <div className="journey-showcase">
+        <motion.div
+          initial={{
+            opacity: 0,
+            y: 30,
+            scale: 0.97,
+          }}
+          whileInView={{
+            opacity: 1,
+            y: 0,
+            scale: 1,
+          }}
+          viewport={{ once: true }}
+          transition={{
+            duration: 0.8,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+          animate={{
+            y: [0, -8, 0],
+          }}
+          style={{
+            willChange: "transform",
+          }}
+        >
+          <StepCard
+            step={steps[currentStep]}
+            onContinue={() => {
+              setUserInteracted(true);
+              nextStep();
+            }}
+          />
+        </motion.div>
+      </div>
 
- <motion.div
-  animate={{
-    y: [0, -8, 0],
-  }}
-  transition={{
-    duration: 5.5,
-    repeat: Infinity,
-    repeatType: "mirror",
-    ease: "easeInOut",
-  }}
-  style={{
-    willChange: "transform",
-  }}
->
-    <StepCard
-      step={steps[currentStep]}
-      onContinue={() => {
-        setUserInteracted(true);
-        nextStep();
-      }}
-    />
-  </motion.div>
-
-</div>
-
-      <div className="journey-progress">
+      <motion.div
+        className="journey-progress"
+        initial={{
+          opacity: 0,
+          y: 12,
+        }}
+        whileInView={{
+          opacity: 1,
+          y: 0,
+        }}
+        viewport={{ once: true }}
+        transition={{
+          duration: 0.6,
+          delay: 0.65,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+      >
         <div className="progress-line"></div>
 
         {steps.map((step, index) => (
@@ -86,7 +113,7 @@ useEffect(() => {
             </span>
           </div>
         ))}
-      </div>
+      </motion.div>
     </motion.section>
   );
 }

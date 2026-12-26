@@ -5,6 +5,7 @@
 .landing-page{
 
   position:relative;
+   isolation:isolate;
 
   overflow:hidden;
 

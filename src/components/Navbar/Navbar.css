@@ -1,151 +1,246 @@
-/* ===========================
-   NAVBAR
-=========================== */
+/* =========================================================
+   MINDscroll — NAVBAR
+   Locked v2 editorial system
+   ========================================================= */
 
 .navbar {
-  position: fixed;
+  position: sticky;
   top: 0;
-  left: 0;
+  z-index: 50;
+
   width: 100%;
-  z-index: 1000;
-  transition: all 250ms ease-out;
-  background: transparent;
+  height: 84px;
+
+  background: rgba(251, 244, 233, 0.88);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(34, 26, 18, 0.12);
+
+  transition:
+    background 200ms ease,
+    box-shadow 200ms ease;
 }
+
+
+/* =========================================================
+   SCROLLED STATE
+   ========================================================= */
 
 .navbar.scrolled {
-  background: #ffffff;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  background: rgba(251, 244, 233, 0.94);
+
+  box-shadow:
+    0 8px 24px rgba(22, 50, 74, 0.05);
 }
 
+
+/* =========================================================
+   CONTAINER
+   ========================================================= */
 .navbar-container {
+  position: relative;
+
+  width: 100%;
   max-width: 1200px;
+  height: 100%;
+
   margin: 0 auto;
+  padding: 0 32px;
 
-  padding: 16px 32px;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-/* ===========================
-   LOGO
-=========================== */
-
-.logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+}
+/* =========================================================
+   MINDscroll LOGO
+   ========================================================= */
 
-  text-decoration: none;
+.navbar-brand {
+  flex-shrink: 0;
 
-  color: #355E3B;
+  color: #16324A;
 
-  font-size: 24px;
+  font-family: "Fraunces", Georgia, serif;
 
-  font-weight: 700;
+  font-size: 22px;
+  line-height: 1;
+
+  font-weight: 600;
+
+  letter-spacing: -0.02em;
 }
 
-.navbar-logo {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
-}
 
-/* ===========================
-   NAV LINKS
-=========================== */
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
 
-.nav-links {
+.navbar-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+
   display: flex;
-  gap: 32px;
+  align-items: center;
+
+  gap: 40px;
 }
 
-.nav-links a {
-  text-decoration: none;
-  color: #5D6F66;
-  font-size: 16px;
+/* =========================================================
+   NAV BUTTONS
+   ========================================================= */
+
+.nav-link-btn {
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #6E5F4E;
+
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+
+  font-size: 14.5px;
+  line-height: 1;
+
   font-weight: 500;
-  transition: color .25s ease;
+
+  cursor: pointer;
+
+  transition:
+    color 200ms ease,
+    transform 200ms ease;
 }
 
-.nav-links a:hover {
-  color: #355e3b;
-}
-.nav-link-btn{
-  background:none;
-  border:none;
-  padding:0;
-  margin:0;
+.nav-link-btn:hover {
+  color: #16324A;
 
-  font:inherit;
-
-  color:#5D6F66;
-
-  font-size:16px;
-  font-weight:500;
-
-  cursor:pointer;
-
-  transition:color .25s ease;
+  transform: translateY(-1px);
 }
 
-.nav-link-btn:hover{
-  color:#355E3B;
-}
 
-/* ===========================
-   BUTTONS
-=========================== */
+/* =========================================================
+   RIGHT SIDE
+   ========================================================= */
 
 .nav-actions {
   display: flex;
-  gap: 16px;
+  align-items: center;
+
+  margin-left: auto;
+
+  flex-shrink: 0;
 }
 
-.sign-in-btn {
-  background: transparent;
-  border: none;
-  color: #355e3b;
-  font-size: 16px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: color 250ms ease-out;
-}
-
-.sign-in-btn:hover {
-  color: #2a4b2f;
-}
+/* =========================================================
+   PRIMARY NAV CTA
+   ========================================================= */
 
 .get-started-btn {
-  background: #355e3b;
-  color: white;
-  border: none;
-  padding: 12px 24px;
-  border-radius: 12px;
-  cursor: pointer;
-  font-size: 16px;
-  font-weight: 600;
-  box-shadow: 0 8px 24px rgba(53,94,59,0.18);
+  display: inline-flex;
 
-  transition: all .3s ease;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+
+  padding: 11px 24px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #E68A3A,
+      #B8562F
+    );
+
+  color: #FFFFFF;
+
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+
+  font-size: 14.5px;
+  line-height: 1;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 10px 24px -8px rgba(201, 106, 34, 0.5);
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
 }
 
 .get-started-btn:hover {
-  background: #2a4b2f;
-  transform: translateY(-2px);
-  box-shadow: 0 12px 30px rgba(53,94,59,0.22);
-}
-/* ===========================
-   RESPONSIVE
-=========================== */
+  transform: translateY(-1px);
 
-@media (max-width: 900px) {
-  .nav-links {
-    display: none;
-  }
+  box-shadow:
+    0 14px 30px -10px rgba(201, 106, 34, 0.55);
+}
+
+.get-started-btn:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 820px) {
 
   .navbar-container {
     padding: 0 24px;
+  }
+
+  .navbar-links {
+    gap: 24px;
+    margin-right: 24px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 680px) {
+
+  .navbar {
+    height: 72px;
+  }
+
+  .navbar-container {
+    padding: 0 20px;
+  }
+
+  .navbar-brand {
+    font-size: 20px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .get-started-btn {
+    min-height: 40px;
+
+    padding: 10px 17px;
+
+    font-size: 13px;
   }
 }

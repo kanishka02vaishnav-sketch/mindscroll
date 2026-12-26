@@ -5,23 +5,24 @@ import TheWonder from "../components/Explore/TheWonder/TheWonder";
 import TheAche from "../components/Explore/TheAche/TheAche";
 import TheSlip from "../components/Explore/TheSlip/TheSlip";
 import TheReturn from "../components/Explore/TheReturn/TheReturn";
+import TodaysMoment from "../components/Explore/EvidenceChapter/TodaysMoment/TodaysMoment";
 
 export default function ExplorePage() {
   return (
     <main className="explore-page">
+      <ExploreHero />
 
-     <ExploreHero />
+      <TheReach />
 
-<TheReach />
+      <TheWonder />
 
-<TheWonder />
+      <TheAche />
 
-<TheAche />
+      <TheSlip />
 
-<TheSlip />
+      <TheReturn />
 
-<TheReturn />
-
+      <TodaysMoment />
     </main>
   );
 }

@@ -1,174 +1,128 @@
-/* =====================================
+/* ======================================
    GLOBAL BACKGROUND
-===================================== */
+====================================== */
 
-.background-canvas{
+.background-canvas {
+  position: fixed;
+  inset: 0;
 
-  position:fixed;
+  z-index: -20;
 
-  inset:0;
+  overflow: hidden;
 
-  overflow:hidden;
+  pointer-events: none;
 
-  pointer-events:none;
-
-  z-index:-1;
-
-  background:#FCFDFC;
-
+  background: #FCFCFA;
 }
 
-/* =====================================
-   SOFT GRADIENT
-===================================== */
 
-.bg-gradient{
+/* ======================================
+   SHARED GLOW
+====================================== */
 
-  position:absolute;
+.canvas-glow {
+  position: absolute;
 
-  inset:0;
+  width: 1800px;
+  height: 1800px;
+
+  border-radius: 50%;
+
+  filter: blur(220px);
+
+  opacity: .55;
+}
+
+
+/* ======================================
+   HERO ATMOSPHERE
+====================================== */
+
+.canvas-warm {
+  top: -700px;
+  left: -450px;
 
   background:
-  radial-gradient(
-      circle at 50% 15%,
-      rgba(111,175,143,.12),
-      transparent 45%
-  );
-
+    radial-gradient(
+      circle,
+      rgba(255,244,222,.95) 0%,
+      rgba(255,250,244,.45) 45%,
+      transparent 75%
+    );
 }
 
-/* =====================================
-   FLOATING ORBS
-===================================== */
 
-.bg-orb{
+/* ======================================
+   REACH / PAUSE
+====================================== */
 
-  position:absolute;
+.canvas-sage {
+  top: 18%;
+  right: -650px;
 
-  border-radius:50%;
-
-  filter:blur(120px);
-
-  opacity:.28;
-
+  background:
+    radial-gradient(
+      circle,
+      rgba(225,239,228,.90) 0%,
+      rgba(248,251,249,.45) 45%,
+      transparent 75%
+    );
 }
 
-.orb-1{
 
-  width:620px;
+/* ======================================
+   CURIOSITY
+====================================== */
 
-  height:620px;
+.canvas-mist {
+  top: 48%;
+  left: -600px;
 
-  top:-180px;
-
-  left:-120px;
-
-  background:#DDEEDF;
-
-  animation:floatOne 18s ease-in-out infinite;
-
+  background:
+    radial-gradient(
+      circle,
+      rgba(231,239,247,.85) 0%,
+      rgba(249,251,253,.40) 45%,
+      transparent 75%
+    );
 }
 
-.orb-2{
 
-  width:520px;
+/* ======================================
+   RETURN
+====================================== */
 
-  height:520px;
+.canvas-stone {
+  bottom: -700px;
+  right: -550px;
 
-  right:-120px;
-
-  top:420px;
-
-  background:#EAF5EC;
-
-  animation:floatTwo 22s ease-in-out infinite;
-
+  background:
+    radial-gradient(
+      circle,
+      rgba(239,239,239,.80) 0%,
+      rgba(250,250,250,.35) 45%,
+      transparent 75%
+    );
 }
 
-.orb-3{
 
-  width:420px;
+/* ======================================
+   FILM GRAIN
+====================================== */
 
-  height:420px;
+.canvas-noise {
+  position: absolute;
 
-  left:50%;
+  inset: 0;
 
-  bottom:-180px;
+  opacity: .025;
 
-  transform:translateX(-50%);
+  background-image:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(0,0,0,.10) 0 1px,
+      transparent 1px
+    );
 
-  background:#F1F7F3;
-
-  animation:floatThree 26s ease-in-out infinite;
-
-}
-
-/* =====================================
-   MOTION
-===================================== */
-
-@keyframes floatOne{
-
-  0%{
-
-    transform:translate(0,0);
-
-  }
-
-  50%{
-
-    transform:translate(40px,30px);
-
-  }
-
-  100%{
-
-    transform:translate(0,0);
-
-  }
-
-}
-
-@keyframes floatTwo{
-
-  0%{
-
-    transform:translate(0,0);
-
-  }
-
-  50%{
-
-    transform:translate(-40px,-30px);
-
-  }
-
-  100%{
-
-    transform:translate(0,0);
-
-  }
-
-}
-
-@keyframes floatThree{
-
-  0%{
-
-    transform:translateX(-50%) translateY(0);
-
-  }
-
-  50%{
-
-    transform:translateX(-50%) translateY(-30px);
-
-  }
-
-  100%{
-
-    transform:translateX(-50%) translateY(0);
-
-  }
-
+  background-size: 18px 18px;
 }

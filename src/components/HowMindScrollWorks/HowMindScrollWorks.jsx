@@ -1,6 +1,7 @@
 import "./HowMindScrollWorks.css";
 import { useEffect } from "react";
 import { motion, useMotionValue, useTransform, animate } from "framer-motion";
+import AtmosphereGlow from "../AtmosphereGlow/AtmosphereGlow";
 import {
   Heart,
   Sparkles,
@@ -120,27 +121,46 @@ function CountUp({ value }) {
 export default function HowMindScrollWorks() {
   return (
     <section id="how-it-works" className="works">
+
+      <AtmosphereGlow variant="understanding" />
+
       <div className="works-container">
 
         {/* Header */}
 
-        <div className="works-header">
-          <span className="works-eyebrow">
-            From Reflection to Understanding
-          </span>
+    <motion.div
+  className="works-header"
+  initial={{
+    opacity: 0,
+    y: 30,
+  }}
+  whileInView={{
+    opacity: 1,
+    y: 0,
+  }}
+  viewport={{ once: true }}
+  transition={{
+    duration: 0.8,
+    ease: [0.22, 1, 0.36, 1],
+  }}
+>
+  <span className="works-eyebrow">
+    From Reflection to Understanding
+  </span>
 
-          <h2>
-            Every honest reflection becomes
-            <br />
-            part of a bigger picture.
-          </h2>
+  <h2>
+    Every honest reflection becomes
+    <br />
+    part of a bigger picture.
+  </h2>
 
-          <p>
-            Every reflection is a small moment of awareness.
-            Over time, MindScroll gently connects those moments
-            to help you better understand your relationship with technology.
-          </p>
-        </div>
+  <p>
+    Every reflection is a small moment of awareness.
+    Over time, MindScroll gently connects those moments
+    to help you better understand your relationship with
+    technology.
+  </p>
+</motion.div>
 
         {/* Story Flow */}
 
@@ -170,11 +190,12 @@ export default function HowMindScrollWorks() {
 <p className="story-description">
   What brought you here—right now?
 </p>
- <motion.div
+<motion.div
   className="choice-grid"
   variants={staggerContainer}
   initial="hidden"
-  animate="visible"
+  whileInView="visible"
+  viewport={{ once: true }}
 >
     <motion.div
       className="choice-chip"
@@ -376,9 +397,25 @@ The story starts making sense.
 </motion.div>
 
 </motion.div> {/* dashboard-mini */}
-<p className="dashboard-note">
+<motion.p
+  className="dashboard-note"
+  initial={{
+    opacity: 0,
+    y: 12,
+  }}
+  whileInView={{
+    opacity: 1,
+    y: 0,
+  }}
+  viewport={{ once: true }}
+  transition={{
+    delay: 0.65,
+    duration: 0.55,
+    ease: [0.22, 1, 0.36, 1],
+  }}
+>
   Insights become more meaningful as you reflect.
-</p>
+</motion.p>
 
 </motion.div> {/* Stage 3 story-card */}
 

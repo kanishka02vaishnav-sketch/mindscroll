@@ -4,6 +4,7 @@ import EmotionalTransition from "../components/EmotionalTransition/EmotionalTran
 import ReflectionJourney from "../components/ReflectionJourney/ReflectionJourney";
 import BackgroundCanvas from "../components/BackgroundCanvas/BackgroundCanvas";
 import HowMindScrollWorks from "../components/HowMindScrollWorks/HowMindScrollWorks";
+import WhyDifferent from "../components/WhyDifferent/WhyDifferent";
 import "./LandingPage.css";
 
 
@@ -14,15 +15,21 @@ export default function LandingPage({
   return (
     <>
 
-      <main className="landing-page">
-        <Hero onGetStarted={onGetStarted} />
+     <main className="landing-page">
 
-        <EmotionalTransition />
+    <BackgroundCanvas />
 
-       <ReflectionJourney />
+  <Hero onGetStarted={onGetStarted} />
+
+<WhyDifferent />
+
+<EmotionalTransition />
+
+<ReflectionJourney />
 
 <HowMindScrollWorks />
-      </main>
+
+</main>
     </>
   );
 }

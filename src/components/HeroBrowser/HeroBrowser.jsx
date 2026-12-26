@@ -1,136 +1,148 @@
 import "./HeroBrowser.css";
+import { User } from "lucide-react";
 
 export default function HeroBrowser() {
+   const today = new Date();
+
+  const formattedDate = today.toLocaleDateString("en-US", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+  });
   return (
-    <div className="browser-frame">
+    <div className="browser-shell">
+      {/* Browser toolbar */}
+      <div className="browser-toolbar">
+        <div className="toolbar-dots">
+          <span />
+          <span />
+          <span />
+        </div>
 
-      <div className="browser-top">
+        <div className="toolbar-url">
+          mindscroll.app/dashboard
+        </div>
 
-  <div className="browser-dots">
-    <span></span>
-    <span></span>
-    <span></span>
-  </div>
-
-  <div className="browser-address">
-    mindscroll.app/dashboard
-  </div>
-
-</div>
-
-      <div className="browser-content">
-
-       <div className="dashboard-top">
-
-  <div>
-    <span className="dashboard-label">
-      Dashboard
-    </span>
-
-    <h3>
-      MindScroll
-    </h3>
-  </div>
-
-  <div className="profile-dot">
-    👤
-  </div>
-
-</div>
-
-
-        <div className="welcome-text">
-  <h4>Good evening 👋</h4>
-  <span>Monday, July 13</span>
-</div>
-
-<div className="score-card">
-
-  <div className="score-ring">
-
-    <div className="ring-circle">
-      <strong>78</strong>
-    </div>
-
-    <span>Habit Score</span>
-
-    <p className="score-change">
-      ↑ +6 this week
-    </p>
-
-  </div>
-
-</div>
-<div className="progress-section">
-
-  <div className="progress-label">
-    <span>Weekly Progress</span>
-    <span>80%</span>
-  </div>
-
-  <div className="progress-bar">
-    <div className="progress-fill"></div>
-  </div>
-
-</div>
-
-        <div className="reflection-card">
-
-  <p>
-    Today's Reflection
-  </p>
-
-  <h4>
-    You opened Instagram during a low-energy moment.
-  </h4>
-
-  <span>
-    🌱 Insight: You're most likely to open social media when your energy dips in the afternoon.
-  </span>
-
-  <p className="reflection-status">
-    ✓ Reflection saved
-  </p>
-
-</div>
-
-
-        <div className="dashboard-grid">
-
-  <div>
-    <span>
-      Mood
-    </span>
-
-    <strong>
-      Calm
-    </strong>
-  </div>
-
-
-  <div>
-    <span>
-      Attention
-    </span>
-
-    <strong>
-      Improving
-    </strong>
-  </div>
-
-<div className="streak-card">
-  <span>
-    🔥 Streak
-  </span>
-
-  <strong>
-    12 Days
-  </strong>
-</div>
-</div>
-            
+        <div className="preview-tag">
+          PREVIEW
+        </div>
       </div>
 
+      {/* Dashboard */}
+      <div className="browser-content">
+        <div className="dashboard-top">
+          <div>
+            <div className="dashboard-label">
+              Dashboard
+            </div>
+
+            <h3>
+              MindScroll
+            </h3>
+
+            <div className="welcome-block">
+              <h2>
+                Good evening <span>👋</span>
+              </h2>
+
+            <p className="dashboard-date">
+            {formattedDate}
+             </p>
+            </div>
+          </div>
+
+          <div className="profile-circle">
+            <User size={18} />
+          </div>
+        </div>
+
+        {/* Habit score */}
+        <div className="habit-card">
+          <div className="habit-ring">
+            <div className="habit-ring-inner">
+              <div>Day 1</div>
+              <span>of 7</span>
+            </div>
+          </div>
+
+          <div className="habit-copy">
+            <h4>Habit Score</h4>
+
+            <p>
+              Unlocks after your first 7 reflections
+            </p>
+          </div>
+        </div>
+
+        <div className="section-divider" />
+
+        {/* This week */}
+        <div className="week-header">
+          <span>This week</span>
+          <span>Day 1 of 7</span>
+        </div>
+
+        <div className="week-grid">
+          <div className="day-box active">M</div>
+          <div className="day-box">T</div>
+          <div className="day-box">W</div>
+          <div className="day-box">T</div>
+          <div className="day-box">F</div>
+          <div className="day-box">S</div>
+          <div className="day-box">S</div>
+        </div>
+
+        <div className="section-divider" />
+
+       {/* Reflection example */}
+<div className="reflection-example">
+  <blockquote>
+    “You reached for your phone
+    mid-conversation — what were you
+    hoping to find?”
+  </blockquote>
+
+          <div className="insight-panel">
+            🌱 Once you've saved a few of
+            these, MindScroll starts noticing
+            the moments that repeat.
+          </div>
+
+          <div className="reflection-status">
+            ✓ Reflection saved
+          </div>
+        </div>
+
+        {/* Another example */}
+        <div className="reflection-example secondary">
+         <blockquote>
+  “You reached for your phone
+  mid-conversation — what were you
+  hoping to find?”
+</blockquote>
+        </div>
+
+        {/* Bottom stats */}
+
+        {/* Bottom stats */}
+    <div className="dashboard-grid">
+      <div className="stat-card">
+        <span>Mood</span>
+        <strong><span className="symbol">◐</span> Calm</strong>
+      </div>
+
+      <div className="stat-card">
+        <span>Attention</span>
+        <strong><span className="symbol">↗</span> Improving</strong>
+      </div>
+
+      <div className="stat-card streak">
+        <span>Reflection streak</span>
+        <strong><span className="symbol">✦</span> Day 1</strong>
+      </div>
     </div>
+
+  </div>
+</div>
   );
 }

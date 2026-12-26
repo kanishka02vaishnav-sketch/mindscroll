@@ -2,15 +2,17 @@ import "./BackgroundCanvas.css";
 
 export default function BackgroundCanvas() {
   return (
-    <div className="background-canvas">
+    <div className="background-canvas" aria-hidden="true">
 
-      <div className="bg-gradient"></div>
+      <div className="canvas-glow canvas-warm"></div>
 
-      <div className="bg-orb orb-1"></div>
+      <div className="canvas-glow canvas-sage"></div>
 
-      <div className="bg-orb orb-2"></div>
+      <div className="canvas-glow canvas-mist"></div>
 
-      <div className="bg-orb orb-3"></div>
+      <div className="canvas-glow canvas-stone"></div>
+
+      <div className="canvas-noise"></div>
 
     </div>
   );
