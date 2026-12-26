@@ -1,16 +1,69 @@
-# React + Vite
+# MindScroll 🌿
+### Understand your digital habits. Keep the good. Change what hurts.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MindScroll is an AI-assisted digital wellbeing product concept designed to help people understand and improve their digital habits through reflection rather than restriction.
 
-Currently, two official plugins are available:
+Instead of treating technology as the enemy, MindScroll encourages users to become more aware of why they use digital platforms, how those experiences make them feel, and whether their digital habits support their wellbeing.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🎯 The Problem
 
-## React Compiler
+People spend significant time on digital platforms, but don't always understand why they open certain apps or how those experiences affect their mood, attention and daily routines.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Most digital wellbeing approaches focus on limiting screen time. MindScroll explores a different approach: building awareness through reflection.
 
-## Expanding the ESLint configuration
+## 💡 Product Vision
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+"Technology isn't the enemy. Unconscious habits are."
+
+MindScroll aims to create a calm, supportive space where users can reflect on their digital behaviour without guilt or judgement.
+
+## ✨ Key Features
+
+- **My Check:** Reflect on why you opened an app and how the experience made you feel.
+- **Explore:** Learn about digital habits, attention and behavioural patterns.
+- **Compare:** Explore differences between intended and actual digital usage.
+- **Habit Score:** Reflect on patterns in your digital behaviour.
+- **Small Habits:** Discover practical experiments for building healthier digital routines.
+- **References:** Explore the ideas and research behind digital wellbeing.
+
+*Note: Features represent the product experience being developed; availability may vary in the current prototype.*
+
+## 👥 Target Audience
+
+- Students who want to understand their digital habits.
+- Individuals interested in digital wellbeing.
+- Parents who want to understand technology use.
+- People interested in behavioural psychology and healthy technology habits.
+
+## 🎨 Design Principles
+
+- Awareness over restriction.
+- Reflection without judgement.
+- Simple and accessible experiences.
+- Calm, minimal and trustworthy interfaces.
+- Behavioural insights translated into practical actions.
+
+## 🛠️ Tools & Technologies
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Firebase
+- AI-assisted development using ChatGPT and Claude
+
+## 👩‍💻 My Contribution
+
+I developed the product concept and defined its vision, problem statement, target audience, key features and user experience direction.
+
+I planned the application structure and user journey, made product and design decisions, and used AI tools such as ChatGPT and Claude to support interface refinement and code implementation.
+
+This project is an ongoing learning experience in product thinking, UX, digital wellbeing and AI-assisted development.
+
+## 🚀 Project Status
+
+MindScroll is an evolving prototype. Its features and experience are being refined as the project develops.
+
+## 🌱 Our Philosophy
+
+**Understand your habits. Keep the good. Change what hurts.**
